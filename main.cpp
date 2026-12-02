@@ -1,4 +1,4 @@
-main.cpp#include <iostream>
+#include <iostream>
 #include "ortak.h"
 #include "modul1.h"
 #include "modul2.h"
